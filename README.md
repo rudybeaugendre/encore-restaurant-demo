@@ -1,26 +1,30 @@
 # Encore
 
-A restaurant ordering demo built with React + Vite. Demo project. Not a real restaurant.
+Restaurant ordering demo with a loyalty program. Not a real restaurant.
 
-## Features
+[Try the demo](https://encore-restaurant-demo.vercel.app)
 
-- Browse menu items and add to cart
-- Multi-step payment flow
-- Loyalty points: earn on every order, redeem at checkout
+## Context
+Bootcamp exercise (Noé, Product Management & AI). Goal: take a loyalty feature from spec to production with Claude Code.
 
-## Getting Started
+## Product rules
+- €1 paid = 1 point
+- 100 points = €5 off, once per order
+- Points expire after 12 months without an order
 
-```bash
+## Product decisions
+- One simple reward tier, so the rule fits in one line
+- Gamification left for a later version
+
+## How it was built
+- Spec with user stories, acceptance criteria and edge cases
+- Built with Claude Code, reviewed through a pull request
+- 47 automated tests
+- React, Vite, Vercel
+
+## Run it locally
 npm install
 npm run dev
-```
-
-## Tech Stack
-
-- React 19
-- Vite
-- GitHub Actions (Claude PR review)
 
 ## Known limitations
-
-- Refunding an order paid with points does not return the points spent.
+- Refunding an order paid with points does not return the points spent
