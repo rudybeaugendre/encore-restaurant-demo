@@ -726,3 +726,65 @@ body {
   padding: 6px 12px;
   border-radius: 999px;
 }
+
+/* ─── Mobile ──────────────────────────────────────────── */
+@media (max-width: 767px) {
+  .app-header {
+    padding: 0 16px;
+  }
+
+  .delivery-eta {
+    padding: 4px 10px;
+    font-size: 0.7rem;
+  }
+
+  .delivery-eta .eta-icon {
+    display: none;
+  }
+
+  /* Le panier passe sous le menu au lieu de le recouvrir */
+  .app-main {
+    flex-direction: column;
+  }
+
+  .menu {
+    padding: 24px 16px;
+  }
+
+  .dish-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cart {
+    width: 100%;
+    height: auto;
+    position: static;
+    border-left: none;
+    border-top: 1px solid #e8e4df;
+    padding: 24px 16px;
+  }
+
+  .modal {
+    padding: 24px 20px;
+  }
+
+  .card-row .card-label,
+  .card-input {
+    min-width: 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 359px) {
+  .app-header h1 {
+    font-size: 1.25rem;
+  }
+
+  .delivery-eta {
+    padding: 4px 8px;
+  }
+
+  .delivery-eta .eta-dot {
+    display: none;
+  }
+}
