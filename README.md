@@ -20,3 +20,7 @@ npm run dev
 - React 19
 - Vite
 - GitHub Actions (Claude PR review)
+
+## Known limitations
+
+- Refunding an order paid with points does not return the points spent.
