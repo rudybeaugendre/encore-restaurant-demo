@@ -42,6 +42,11 @@ describe('ProfileModal', () => {
     expect(screen.queryByText(/more points until your next reward/)).not.toBeInTheDocument();
   });
 
+  it('explains how points are earned and redeemed', () => {
+    render(<ProfileModal pointsBalance={0} orders={[]} onRefund={() => {}} onClose={() => {}} />);
+    expect(screen.getByText('€1 = 1 point. 100 points = €5 off your order.')).toBeInTheDocument();
+  });
+
   it('lists past orders with date, total paid and points earned', () => {
     render(<ProfileModal pointsBalance={20} orders={orders} onRefund={() => {}} onClose={() => {}} />);
     expect(screen.getByText('€20.00 · 20 pts')).toBeInTheDocument();

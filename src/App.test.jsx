@@ -40,6 +40,19 @@ describe('adding the same dish twice', () => {
     expect(within(cartItem).getByText('x2')).toBeInTheDocument();
     expect(within(cartItem).getByText('€13.00')).toBeInTheDocument();
   });
+
+  it('counts every item in the cart badge, not just the lines', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    const add = (name) =>
+      user.click(screen.getByRole('heading', { name }).closest('.dish-card').querySelector('.add-btn'));
+
+    await add('Bruschetta');
+    await add('Bruschetta');
+    await add('Tiramisu');
+
+    expect(container.querySelector('.cart-badge-wrapper .cart-badge')).toHaveTextContent('3');
+  });
 });
 
 describe('loyalty profile', () => {

@@ -33,14 +33,13 @@ export default function App() {
     setCart(cart.filter((item) => item.id !== id));
   }
 
-  const cartCount = cart.length;
+  const cartCount = cart.reduce((count, item) => count + item.quantity, 0);
 
   return (
     <div className="app">
       <header className="app-header">
         <div style={{display:"flex",alignItems:"center",gap:"12px"}}>
-          <img src="/deliveroo-logo.png" alt="Deliveroo" height="36" />
-          <h1>roo<span style={{color:"#1a271f"}}>food</span></h1>
+          <h1>Encore</h1>
           <span className="delivery-eta">
             <span className="eta-dot" />
             <span className="eta-icon">🛵</span>
@@ -68,6 +67,7 @@ export default function App() {
         />
         <Cart cart={cart} onRemove={removeFromCart} onCheckout={() => setShowPayment(true)} />
       </main>
+      <footer className="app-footer">Demo project. Not a real restaurant.</footer>
       {showPayment && (
         <PaymentModal
           cart={cart}
