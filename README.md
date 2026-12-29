@@ -1,12 +1,12 @@
-# 🍕 Restaurant Demo
+# Encore
 
-A Deliveroo-style restaurant ordering app built with React + Vite.
+A restaurant ordering demo built with React + Vite. Demo project. Not a real restaurant.
 
 ## Features
 
 - Browse menu items and add to cart
 - Multi-step payment flow
-- Deliveroo brand identity
+- Loyalty points: earn on every order, redeem at checkout
 
 ## Getting Started
 
@@ -17,6 +17,6 @@ npm run dev
 
 ## Tech Stack
 
-- React 18
+- React 19
 - Vite
 - GitHub Actions (Claude PR review)
