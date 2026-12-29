@@ -1,4 +1,4 @@
-import { getRedemptionEligibility } from "../loyalty";
+import { getRedemptionEligibility, REDEMPTION_TIER_POINTS, REDEMPTION_TIER_VALUE } from "../loyalty";
 
 function formatDate(isoString) {
   return new Date(isoString).toLocaleDateString("en-GB", {
@@ -22,6 +22,9 @@ export default function ProfileModal({ pointsBalance, orders, onRefund, onClose 
             {missingPoints} more points until your next reward
           </p>
         )}
+        <p className="loyalty-rule">
+          €1 = 1 point. {REDEMPTION_TIER_POINTS} points = €{REDEMPTION_TIER_VALUE} off your order.
+        </p>
 
         {orders.length === 0 ? (
           <p className="cart-empty">No orders yet.</p>

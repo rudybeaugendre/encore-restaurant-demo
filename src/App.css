@@ -676,6 +676,16 @@ body {
   margin-bottom: 4px;
 }
 
+.loyalty-rule {
+  font-size: 0.875rem;
+  color: #55645b;
+  margin-top: 8px;
+}
+
+.modal .cart-empty {
+  margin-bottom: 24px;
+}
+
 .loyalty-order-list {
   list-style: none;
   display: flex;
