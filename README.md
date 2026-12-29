@@ -1,4 +1,4 @@
-# Encore
+# 💜 Encore
 
 Restaurant ordering demo with a loyalty program. Not a real restaurant.
 
